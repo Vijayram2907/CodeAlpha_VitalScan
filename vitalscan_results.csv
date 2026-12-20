@@ -1,0 +1,9 @@
+Disease,Model,CV Accuracy,Test ROC-AUC
+Liver,Logistic Regression,0.6245,0.8303
+Liver,SVM,0.5966,0.8441
+Liver,Random Forest,0.7102,0.7847
+Liver,XGBoost,0.6996,0.7279
+Kidney,Logistic Regression,0.9969,1.0
+Kidney,SVM,0.9938,1.0
+Kidney,Random Forest,1.0,1.0
+Kidney,XGBoost,0.9969,1.0
