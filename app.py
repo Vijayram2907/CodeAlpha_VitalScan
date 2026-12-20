@@ -67,7 +67,7 @@ if st.button("Check my risk"):
     pipe = info["model"]
     sc, lr = pipe.named_steps["scale"], pipe.named_steps["model"]
     contrib = lr.coef_[0] * ((row.values[0] - sc.mean_) / sc.scale_)
-    order = [i for i in np.argsort(contrib)[::-1][:3] if contrib[i] > 0]
+    order = [i for i in np.argsort(contrib)[::-1][:3] if contrib[i] > 0.25]
 
     st.subheader("Top reasons raising the risk")
     reasons = []
